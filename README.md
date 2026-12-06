@@ -45,6 +45,10 @@ This project:
   
   Analysis of stroke trial data (modified Rankin scale)
 
+- stroke_m_out_of_n_bootstrap.R
+  
+  Bootstrap 95% one-sided confidence limits for the stroke data bounds
+
 - tables for ordinal bounds.R
   
   Example matrices and numerical illustrations
